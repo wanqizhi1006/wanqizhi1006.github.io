@@ -1,18 +1,26 @@
 最新消息：
 ======
-[30] Qizhi Wan, Changxuan Wan, Keli Xiao, Rong Hu, Hui Xiong, Dexi Liu, and Xiping Liu. A Gradually Aggregated Multi-Layer Dual-Attention Scheme for Event Representation. Artificial Intelligence, 二审中. (CCF推荐国际A类期刊)
+[1] Qizhi Wan, Tao Liu, Changxuan Wan, Rong Hu, Keli Xiao, and Yuxin Shuai. Event Pattern-Instance Graph: A Multi-Round Role Representation Learning Strategy for Document-Level Event Argument Extraction. Findings of the Association for Computational Linguistics: ACL 2025, Vienna, Austria, July 27-August 1, 2025, 1865-1877 (CCF推荐国际A类会议)
 
-[29] Qizhi Wan, Changxuan Wan, Keli Xiao, Rong Hu, Dexi Liu, Xiping Liu, Hui Xiong. Token-Token Matrix-based Seq2Seq Generation Approach for Joint Document-Level Event Extraction. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 审稿中. (CCF推荐国际A类期刊)
+[2] Qizhi Wan, Changxuan Wan, Keli Xiao, Rong Hu, Dexi Liu, Guoqiong Liao, Xiping Liu, and Yuxin Shuai. A Multifocal Graph-based Neural Network Scheme for Topic Event Extraction. ACM Transactions on Information Systems (TOIS), 2025, 43(1): 1-36. (CCF推荐国际A类期刊)
 
-[28] Qizhi Wan, Tao Liu, Changxuan Wan, Rong Hu, Keli Xiao, and Yuxin Shuai. Event Pattern-Instance Graph: A Multi-Round Role Representation Learning Strategy for Document-Level Event Argument Extraction. ACL 2025, 审稿中. (CCF推荐国际A类会议)
+[3] Qizhi Wan, Changxuan Wan, Keli Xiao, Hui Xiong, Dexi Liu, Xiping Liu, Rong Hu. Token-Event-Role Structure-based Multi-Channel Document-Level Event Extraction. ACM Transactions on Information Systems (TOIS), 2024, 42(4): 1-27. (CCF推荐国际A类期刊)
 
-[27] Qizhi Wan, Yuxin Shuai, Changxuan Wan, Dexi Liu, Xiping Liu, Rong Hu, and Tao Liu. A Dual Self-Attention-Driven Embedding Learning Model for Document-Level Event Argument Extraction. ACL 2025, 审稿中. (CCF推荐国际A类会议)
+[4] Qizhi Wan, Changxuan Wan, Keli Xiao, Kun Lu, Chenliang Li, Xiping Liu, Dexi Liu. Dependency Structure-Enhanced Graph Attention Networks for Event Detection. In Proceedings of the 38th Annual AAAI Conference on Artificial Intelligence (AAAI), Vancouver, Canada, February 20-27, 2024, 19098-19106. (CCF推荐国际A类会议)
 
-[26] Rong Hu, Changxuan Wan, Qizhi Wan*, Keli Xiao, Sicheng Zhao, Dexi Liu, and Xiping Liu. Prediction Iteration-Based Bidirectional Span Prediction Approach for Document-Level Event Argument Extraction. ACL 2025, Meta-Review 3分. (CCF推荐国际A类会议)
+[5] Qizhi Wan, Changxuan Wan, Keli Xiao, Dexi Liu, Chenliang Li, Bolong Zheng, Xiping Liu, Rong Hu. Joint Document-Level Event Extraction via Token-Token Bidirectional Event Completed Graph. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL), Toronto, Cabada, July 9-14, 2023, 10481-10492. (CCF推荐国际A类会议)
 
-[25] Rong Hu, Changxuan Wan, Keli Xiao, Qizhi Wan*, Sicheng Zhao, Dexi Liu, and Xiping Liu. RFHG: A Role-Focused Heterogeneous Graph for Document-Level Event Argument Extraction. ACM Transactions on Information Systems (TOIS), 审稿中. (CCF推荐国际A类期刊)
+[6] Qizhi Wan, Changxuan Wan, Keli Xiao, Rong Hu, Dexi Liu. A Multi-Channel Hierarchical Graph Attention for Open Event Extraction. ACM Transactions on Information Systems (TOIS), 2023, 41(1): 1-27. (CCF推荐国际A类期刊)
 
-[24] Rong Hu, Changxuan Wan, Keli Xiao, Qizhi Wan*, Yuxin Shuai, Xiping Liu, and Dexi Liu. Role-Pair Event Tracing Graph for Joint Document-Level Event Extraction. ACM Transactions on Information Systems (TOIS), 审稿中. (CCF推荐国际A类期刊)
+[7] Yitao Zhang, Changxuan Wan, Keli Xiao, Qizhi Wan, Dexi Liu, Xiping Liu. rHDP: An Aspect Sharing-Enhanced Hierarchical Topic Model for Multi-Domain Corpus. ACM Transactions on Information Systems (TOIS), 2024, 42(3): 71: 1-30. (CCF推荐国际A类期刊)
+
+[8] Level-wise Exploration with Adaptive Fine-graining for Text-to-SQL Skeleton Prediction. In Proceedings the 2026 IEEE International Conference on Data Engineering (ICDE), 2026. (CCF推荐国际A类会议)
+
+[9] Qizhi Wan, Changxuan Wan, Rong Hu, Dexi Liu, Wenwu Xu, Kang Xu, Meihua Zou, Tao Liu, Jie Yang, Zhenwei Xiong. OEE-CFC: A Dataset for Open Event Extraction from Chinese Financial Commentary. Findings of the Association for Computational Linguistics: EMNLP 2024, Miami, Florida, November 12-16, 4446-4459. (CCF推荐国际B类会议)
+
+[10] Qizhi Wan, Changxuan Wan, Keli Xiao, Rong Hu, Dexi Liu, Xiping Liu. CFERE: Multi-type Chinese financial event relation extraction. Information Sciences, 2023, 630: 119-134. (CCF推荐国际B类期刊)
+
+[11] Rong Hu, Changxuan Wan*, Qizhi Wan*, Keli Xiao, Yuxin Shuai, Xiping Liu, and Dexi Liu. Role-Pair Event Tracing Graph for Joint Document-Level Event Extraction. IEEE Transactions on Audio, Speech and Language Processing (TASLP), 2026. (CAAI推荐国际A类期刊)
 
 主要论著：
 ------
